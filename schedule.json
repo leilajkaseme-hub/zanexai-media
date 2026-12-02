@@ -140,20 +140,6 @@
 "published_id": "18474072769118787"
 },
 {
-"id": "tt_v2_anthropic_1019",
-"platform": "tiktok",
-"at": "2026-10-18T23:30:00Z",
-"status": "failed",
-"text": "Anthropic made $16.8 billion in three months\n\n#anthropic #claude #ai #ainews #ipo",
-"title": null,
-"cover_url": null,
-"video_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/v2_anthropic_2026-10-19-eSPFKeBigUnnMNAPT17Q5vNh2QLQse.mp4",
-"permalink": null,
-"error": "tiktok_post.mjs exit 1: 2026-10-18T23:57:20.932Z ERROR upload not finished after 10 minutes (status \"\")",
-"posted": null,
-"published_id": null
-},
-{
 "id": "tt_v2_roast_1019",
 "platform": "tiktok",
 "at": "2026-10-19T02:30:00Z",
