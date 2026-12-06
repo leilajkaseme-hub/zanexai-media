@@ -1,19 +1,5 @@
 [
 {
-"id": "instagram_2026-10-20_short_15-skills-youtubers_1792600240",
-"platform": "instagram",
-"at": "2026-10-22T01:16:00Z",
-"status": "done",
-"text": "My newest video got one view. So I let a free Claude skill judge it, and it found the lie in my own title in about 5 seconds 😅\n\nThe skill pack is free (MIT). One line to install:\nnpx skills@latest add TheCraigHewitt/skills/youtube\n\nWould you let Claude rewrite your hooks?\n\n#claude #claudeskills #you",
-"title": null,
-"cover_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-20_short_15-skills-youtubers_cover-0kVORlx6hNWkD5Pey4vKkxCHev2yqs.jpg",
-"video_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-20_short_15-skills-youtubers-rPRADI7zqbXncaerzEeyaE78dgb2J3.mp4",
-"permalink": "https://www.instagram.com/reel/DexybuVAJaz/",
-"error": null,
-"posted": "2026-10-22T01:20:50+00:00",
-"published_id": "17981896109913049"
-},
-{
 "id": "tiktok_2026-10-20_short_15-skills-youtubers_1792600241",
 "platform": "tiktok",
 "at": "2026-10-22T01:23:00Z",
@@ -26,20 +12,6 @@
 "error": null,
 "posted": "2026-10-22T01:27:52+00:00",
 "published_id": "tiktok"
-},
-{
-"id": "threads_2026-10-20_short_15-skills-youtubers_1792600241",
-"platform": "threads",
-"at": "2026-10-22T01:16:00Z",
-"status": "done",
-"text": "My last video got exactly one view. A free Claude skill for hooks told me why in seconds: my title promised \"no editing app\" and five seconds in I say CapCut. Fair. The skills are free: github.com/TheCraigHewitt/skills",
-"title": null,
-"cover_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-20_short_15-skills-youtubers_cover-0kVORlx6hNWkD5Pey4vKkxCHev2yqs.jpg",
-"video_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-20_short_15-skills-youtubers-rPRADI7zqbXncaerzEeyaE78dgb2J3.mp4",
-"permalink": "https://www.threads.com/@zanexai/post/DexyiiXj9vs",
-"error": null,
-"posted": "2026-10-22T01:21:35+00:00",
-"published_id": "17951816457323231"
 },
 {
 "id": "instagram_2026-10-21_short_lost-bitcoin_1792674726",
