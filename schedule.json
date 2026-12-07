@@ -1,19 +1,5 @@
 [
 {
-"id": "instagram_2026-10-21_short_five-agents-at-once_1792674906",
-"platform": "instagram",
-"at": "2026-10-23T00:14:00Z",
-"status": "done",
-"text": "I gave five Claude agents the exact same job: a website for a little bakery in Lisbon 🥐\n\nI expected five different sites. I got the same blue tiles and the same custard tart, five times. Three of them even wrote the same headline, word for word.\n\nThen I added ONE line for each: a diner, a tea house,",
-"title": null,
-"cover_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-21_short_five-agents-at-once_cover-PvQP6T4wcvAs4JdHLFvlSrV922MsDA.jpg",
-"video_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-21_short_five-agents-at-once-6rT0EIHvWrLM1W1HN1ILuzAQzyVe2J.mp4",
-"permalink": "https://www.instagram.com/reel/De0PtwIIFap/",
-"error": null,
-"posted": "2026-10-23T00:15:08+00:00",
-"published_id": "17944940244359225"
-},
-{
 "id": "tiktok_2026-10-21_short_five-agents-at-once_1792674906",
 "platform": "tiktok",
 "at": "2026-10-23T00:30:00Z",
@@ -26,48 +12,6 @@
 "error": null,
 "posted": "2026-10-23T00:34:11+00:00",
 "published_id": "tiktok"
-},
-{
-"id": "threads_2026-10-21_short_five-agents-at-once_1792674907",
-"platform": "threads",
-"at": "2026-10-23T00:14:00Z",
-"status": "done",
-"text": "Tested 5 Claude agents on the same job: a website for a small bakery in Lisbon. All five came back with blue tiles and a custard tart, and three wrote the same headline word for word. Then I gave each one a different style line and got five completely different sites. More agents only help with diff",
-"title": null,
-"cover_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-21_short_five-agents-at-once_cover-PvQP6T4wcvAs4JdHLFvlSrV922MsDA.jpg",
-"video_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-21_short_five-agents-at-once-6rT0EIHvWrLM1W1HN1ILuzAQzyVe2J.mp4",
-"permalink": "https://www.threads.com/@zanexai/post/De0P0VxgeHH",
-"error": null,
-"posted": "2026-10-23T00:15:54+00:00",
-"published_id": "18148897888562842"
-},
-{
-"id": "facebook_2026-10-21_short_five-agents-at-once_1792674907",
-"platform": "facebook",
-"at": "2026-10-23T00:14:00Z",
-"status": "failed",
-"text": "I gave five AI agents the exact same job: build a website for a little bakery in Lisbon.\n\nI expected five different sites. I got the same blue tiles and the same custard tart, five times. Three of them even wrote the same headline, word for word.\n\nSo I sent it again with one extra line for each: a d",
-"title": "AI Agents Built the Same Site",
-"cover_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-21_short_five-agents-at-once_cover-PvQP6T4wcvAs4JdHLFvlSrV922MsDA.jpg",
-"video_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-21_short_five-agents-at-once-6rT0EIHvWrLM1W1HN1ILuzAQzyVe2J.mp4",
-"permalink": null,
-"error": "HTTP 400 b'{\"error\":{\"message\":\"Confirmez votre identit\\\\u00e9 avant de pouvoir publier au nom de cette Page. Ouvrez l\\\\u2019application\\\\u00a0Facebook sur votre t\\\\u00e9l\\\\u00e9phone et suivez les instructions.\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AeutsC9A3o7DcDllF",
-"posted": null,
-"published_id": null
-},
-{
-"id": "x_2026-10-21_short_five-agents-at-once_1792674907",
-"platform": "x",
-"at": "2026-10-23T00:14:00Z",
-"status": "done",
-"text": "I gave 5 Claude agents the same job: a website for a bakery. Same blue tiles, same tart, 3 identical headlines. One extra line each changed everything. Which one wins, 1 to 5?",
-"title": null,
-"cover_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-21_short_five-agents-at-once_cover-PvQP6T4wcvAs4JdHLFvlSrV922MsDA.jpg",
-"video_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-21_short_five-agents-at-once-6rT0EIHvWrLM1W1HN1ILuzAQzyVe2J.mp4",
-"permalink": "https://x.com/zanexai0/status/2113424471600324854",
-"error": null,
-"posted": "2026-10-23T00:17:29+00:00",
-"published_id": "x"
 },
 {
 "id": "instagram_2026-10-20_short_claude-motion-graphics-now_1792693332",
