@@ -1,19 +1,5 @@
 [
 {
-"id": "instagram_2026-10-20_short_claude-motion-graphics-now_1792693332",
-"platform": "instagram",
-"at": "2026-10-23T01:41:00Z",
-"status": "done",
-"text": "No skills, an empty folder, just my raw clip and plain Claude Code.\n\nMessage 1 gave me a template. Message 2 (me complaining) gave me this. My full 52 second take: 23 minutes, 188k tokens, and a few real flaws I show you.\n\nFull test on my YouTube @zanexai\n\n#claudecode #motiongraphics #videoediting #",
-"title": null,
-"cover_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-20_short_claude-motion-graphics-now_cover-IZRK3JPSKGFzhhDkGm2UV506ust4Vy.jpg",
-"video_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-20_short_claude-motion-graphics-now-A6D6mmxvMXllYJrH9eN847Lb1Ytouh.mp4",
-"permalink": "https://www.instagram.com/reel/De0aBJNCmqN/",
-"error": null,
-"posted": "2026-10-23T01:45:06+00:00",
-"published_id": "18377154946241949"
-},
-{
 "id": "tiktok_2026-10-20_short_claude-motion-graphics-now_1792693333",
 "platform": "tiktok",
 "at": "2026-10-23T01:50:00Z",
@@ -26,48 +12,6 @@
 "error": null,
 "posted": "2026-10-23T01:53:13+00:00",
 "published_id": "tiktok"
-},
-{
-"id": "threads_2026-10-20_short_claude-motion-graphics-now_1792693333",
-"platform": "threads",
-"at": "2026-10-23T01:41:00Z",
-"status": "done",
-"text": "Tested plain Claude Code as a video editor: raw clip, empty folder, no skills. One lazy message = template look. One honest complaint = this. My full 52 s take took 23 minutes and 188k tokens, with real flaws. Free tools it used: Remotion, whisper.cpp, ffmpeg.",
-"title": null,
-"cover_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-20_short_claude-motion-graphics-now_cover-IZRK3JPSKGFzhhDkGm2UV506ust4Vy.jpg",
-"video_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-20_short_claude-motion-graphics-now-A6D6mmxvMXllYJrH9eN847Lb1Ytouh.mp4",
-"permalink": "https://www.threads.com/@zanexai/post/De0aHNiDE0c",
-"error": null,
-"posted": "2026-10-23T01:45:50+00:00",
-"published_id": "18419500198157141"
-},
-{
-"id": "facebook_2026-10-20_short_claude-motion-graphics-now_1792693333",
-"platform": "facebook",
-"at": "2026-10-23T01:41:00Z",
-"status": "failed",
-"text": "I gave plain Claude Code my raw clip, an empty folder and no skills, and asked for motion graphics.\n\nThe first message gave me a template look. Then I told it honestly what was wrong, and the second try gave me this. My full 52 second take took 23 minutes and 188k tokens, and it still has a few real",
-"title": "Claude Code Edited My Raw Clip",
-"cover_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-20_short_claude-motion-graphics-now_cover-IZRK3JPSKGFzhhDkGm2UV506ust4Vy.jpg",
-"video_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-20_short_claude-motion-graphics-now-A6D6mmxvMXllYJrH9eN847Lb1Ytouh.mp4",
-"permalink": null,
-"error": "HTTP 400 b'{\"error\":{\"message\":\"Confirmez votre identit\\\\u00e9 avant de pouvoir publier au nom de cette Page. Ouvrez l\\\\u2019application\\\\u00a0Facebook sur votre t\\\\u00e9l\\\\u00e9phone et suivez les instructions.\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AeuAb7qzggDigy7Q7",
-"posted": null,
-"published_id": null
-},
-{
-"id": "x_2026-10-20_short_claude-motion-graphics-now_1792693334",
-"platform": "x",
-"at": "2026-10-23T01:41:00Z",
-"status": "done",
-"text": "I gave plain Claude Code my raw clip and an empty folder, no skills. First message: template look. One honest complaint later: this. 52 s of video, 23 minutes, 188k tokens, a few real flaws.",
-"title": null,
-"cover_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-20_short_claude-motion-graphics-now_cover-IZRK3JPSKGFzhhDkGm2UV506ust4Vy.jpg",
-"video_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-20_short_claude-motion-graphics-now-A6D6mmxvMXllYJrH9eN847Lb1Ytouh.mp4",
-"permalink": "https://x.com/zanexai0/status/2113446949722714321",
-"error": null,
-"posted": "2026-10-23T01:46:47+00:00",
-"published_id": "x"
 },
 {
 "id": "instagram_2026-10-21_short_ai-guessed-my-iq_1792811310",
