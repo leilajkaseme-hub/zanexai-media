@@ -1,19 +1,5 @@
 [
 {
-"id": "instagram_2026-10-21_short_ai-guessed-my-iq_1792811310",
-"platform": "instagram",
-"at": "2026-10-24T03:15:00Z",
-"status": "done",
-"text": "I asked ChatGPT, Gemini and Claude to guess my IQ, using everything they know about me 👀\n\nChatGPT said 115 to 125, mostly from my image prompts. Gemini wouldn't guess at all, and its memory was off. Claude has memory on and guessed about 125, but first it said nobody can read an IQ off a chat histor",
-"title": null,
-"cover_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-21_short_ai-guessed-my-iq_cover-z5wJQdmVFLpzfh4zvnasLtx9bdndXX.jpg",
-"video_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-21_short_ai-guessed-my-iq_ig-NwSQRZtHrTpEK44C3gSs9ZWqzN9dGb.mp4",
-"permalink": "https://www.instagram.com/reel/De3JTXaicp8/",
-"error": null,
-"posted": "2026-10-24T03:16:42+00:00",
-"published_id": "18100472798537841"
-},
-{
 "id": "tiktok_2026-10-21_short_ai-guessed-my-iq_1792811314",
 "platform": "tiktok",
 "at": "2026-10-24T03:28:00Z",
@@ -26,48 +12,6 @@
 "error": null,
 "posted": "2026-10-24T03:30:08+00:00",
 "published_id": "tiktok"
-},
-{
-"id": "threads_2026-10-21_short_ai-guessed-my-iq_1792811314",
-"platform": "threads",
-"at": "2026-10-24T03:15:00Z",
-"status": "done",
-"text": "I asked ChatGPT, Gemini and Claude to guess my IQ from everything they know about me. ChatGPT: 115 to 125. Gemini: no guess, memory off. Claude: about 125, after saying nobody can read an IQ off a chat history. What would yours say?",
-"title": null,
-"cover_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-21_short_ai-guessed-my-iq_cover-z5wJQdmVFLpzfh4zvnasLtx9bdndXX.jpg",
-"video_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-21_short_ai-guessed-my-iq-twh96sKtP148I0kJNNdsNb0kHohtUh.mp4",
-"permalink": "https://www.threads.com/@zanexai/post/De3JZBUD5p-",
-"error": null,
-"posted": "2026-10-24T03:17:26+00:00",
-"published_id": "17965136049240395"
-},
-{
-"id": "facebook_2026-10-21_short_ai-guessed-my-iq_1792811315",
-"platform": "facebook",
-"at": "2026-10-24T03:15:00Z",
-"status": "failed",
-"text": "I asked ChatGPT, Gemini and Claude to guess my IQ, using everything they know about me.\n\nChatGPT said 115 to 125, mostly from the image prompts I write. Gemini wouldn't guess, and its memory was switched off. Claude has memory on and guessed about 125, but first it said nobody can read an IQ off a c",
-"title": "AI Guessed My IQ",
-"cover_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-21_short_ai-guessed-my-iq_cover-z5wJQdmVFLpzfh4zvnasLtx9bdndXX.jpg",
-"video_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-21_short_ai-guessed-my-iq-twh96sKtP148I0kJNNdsNb0kHohtUh.mp4",
-"permalink": null,
-"error": "HTTP 400 b'{\"error\":{\"message\":\"Confirmez votre identit\\\\u00e9 avant de pouvoir publier au nom de cette Page. Ouvrez l\\\\u2019application\\\\u00a0Facebook sur votre t\\\\u00e9l\\\\u00e9phone et suivez les instructions.\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"Aeuu8rMJjpjLt4kjG",
-"posted": null,
-"published_id": null
-},
-{
-"id": "x_2026-10-21_short_ai-guessed-my-iq_1792811315",
-"platform": "x",
-"at": "2026-10-24T03:15:00Z",
-"status": "done",
-"text": "Asked ChatGPT, Gemini and Claude to guess my IQ from everything they know about me. 115 to 125, no guess, about 125. They read my chats, not my brain.",
-"title": null,
-"cover_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-21_short_ai-guessed-my-iq_cover-z5wJQdmVFLpzfh4zvnasLtx9bdndXX.jpg",
-"video_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-21_short_ai-guessed-my-iq-twh96sKtP148I0kJNNdsNb0kHohtUh.mp4",
-"permalink": "https://x.com/zanexai0/status/2113832443065278707",
-"error": null,
-"posted": "2026-10-24T03:18:36+00:00",
-"published_id": "x"
 },
 {
 "id": "instagram_2026-10-19_short_claude-code-dumber-after-an-hour_1792819913",
