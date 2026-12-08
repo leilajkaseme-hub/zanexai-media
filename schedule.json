@@ -70,20 +70,6 @@
 "published_id": null
 },
 {
-"id": "tiktok_2026-10-19_short_skill-that-installs-skills_1792833713",
-"platform": "tiktok",
-"at": "2026-10-24T23:50:00Z",
-"status": "failed",
-"text": "a claude skill that finds and installs other skills for you 🤯 3.9M installs #claudecode #claudeskills #claude #ai #aitools",
-"title": null,
-"cover_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-19_short_skill-that-installs-skills_cover-daGMTverongmg66jicy0grmXqLAsbf.jpg",
-"video_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-19_short_skill-that-installs-skills-Ccw8QpuMBrcfQmHIltUwiRXIJR9w1C.mp4",
-"permalink": null,
-"error": "tiktok_post.mjs exit 1: 2026-10-25T00:12:54.486Z ERROR download HTTP 403 (video.mp4)",
-"posted": null,
-"published_id": null
-},
-{
 "id": "facebook_2026-10-19_short_claude-code-dumber-after-an-hour_1792819919_r1025",
 "platform": "facebook",
 "at": "2026-10-25T02:11:00Z",
