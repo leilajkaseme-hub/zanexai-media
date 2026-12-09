@@ -70,20 +70,6 @@
 "published_id": null
 },
 {
-"id": "instagram_2026-10-20_short_remove-phone-people-search_1792901013",
-"platform": "instagram",
-"at": "2026-10-25T17:07:00Z",
-"status": "done",
-"text": "People search sites can show your phone number to anyone who types your name.\n\nSo I sent a robot (read only) to 5 of their removal pages, 3 times. TruePeopleSearch, BeenVerified and FastPeopleSearch blocked it every time, before the page even loaded. Spokeo and Whitepages opened.\n\nAnthropic says Cla",
-"title": null,
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-20_short_remove-phone-people-search_cover-1792900991.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-20_short_remove-phone-people-search_ig-1792900987.mp4",
-"permalink": "https://www.instagram.com/reel/De7NZANiIYk/",
-"error": null,
-"posted": "2026-10-25T17:09:19+00:00",
-"published_id": "17901208161604644"
-},
-{
 "id": "tiktok_2026-10-20_short_remove-phone-people-search_1792901051",
 "platform": "tiktok",
 "at": "2026-10-25T17:13:00Z",
@@ -96,48 +82,6 @@
 "error": null,
 "posted": "2026-10-25T17:18:07+00:00",
 "published_id": "tiktok"
-},
-{
-"id": "threads_2026-10-20_short_remove-phone-people-search_1792901053",
-"platform": "threads",
-"at": "2026-10-25T17:07:00Z",
-"status": "done",
-"text": "If your phone number is online: people search sites show it to anyone who types your name. I sent a robot to 5 of their removal pages and 3 blocked it before the page even loaded. Would you trust Claude with the rest?",
-"title": null,
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-20_short_remove-phone-people-search_cover-1792900991.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-20_short_remove-phone-people-search_tt-1792901015.mp4",
-"permalink": "https://www.threads.com/@zanexai/post/De7NeQmjPJD",
-"error": null,
-"posted": "2026-10-25T17:10:02+00:00",
-"published_id": "18111356774605285"
-},
-{
-"id": "facebook_2026-10-20_short_remove-phone-people-search_1792901055",
-"platform": "facebook",
-"at": "2026-10-25T17:07:00Z",
-"status": "failed",
-"text": "If your phone number is online, people search sites can show it to anyone who types your name.\n\nI sent a robot to five of their removal pages. Three of them blocked it before the page even loaded. Anthropic says Claude in Chrome can fill in these forms in your own browser, but the captcha and the em",
-"title": "People Search Sites Blocked My Robot",
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-20_short_remove-phone-people-search_cover-1792900991.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-20_short_remove-phone-people-search_tt-1792901015.mp4",
-"permalink": null,
-"error": "HTTP 400 b'{\"error\":{\"message\":\"Confirmez votre identit\\\\u00e9 avant de pouvoir publier au nom de cette Page. Ouvrez l\\\\u2019application\\\\u00a0Facebook sur votre t\\\\u00e9l\\\\u00e9phone et suivez les instructions.\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AetjUe40OeNqIlnzJ",
-"posted": null,
-"published_id": null
-},
-{
-"id": "x_2026-10-20_short_remove-phone-people-search_1792901058",
-"platform": "x",
-"at": "2026-10-25T17:07:00Z",
-"status": "done",
-"text": "If your phone number is online: 3 of 5 people search removal pages blocked my robot before they even loaded. Spokeo and Whitepages opened. Would you let Claude in Chrome do the rest?",
-"title": null,
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-20_short_remove-phone-people-search_cover-1792900991.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-20_short_remove-phone-people-search_tt-1792901015.mp4",
-"permalink": "https://x.com/zanexai0/status/2114404386226970772",
-"error": null,
-"posted": "2026-10-25T17:11:18+00:00",
-"published_id": "x"
 },
 {
 "id": "instagram_2026-10-16_short_i-asked-4-ais-the-same-impossible-question_1793057593",
