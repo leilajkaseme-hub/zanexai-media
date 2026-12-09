@@ -1,19 +1,5 @@
 [
 {
-"id": "instagram_2026-10-19_short_claude-code-dumber-after-an-hour_1792819913",
-"platform": "instagram",
-"at": "2026-10-25T01:07:00Z",
-"status": "failed",
-"text": "Claude Code isn't tired after an hour. Its context is full 🧠\n\nI checked my own logs: after one hour, my typical session held almost half a million tokens. The docs say it plainly, performance drops as the context fills up.\n\nThe fix is 4 commands: /context to see what fills it, /compact with what to ",
-"title": null,
-"cover_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-19_short_claude-code-dumber-after-an-hour_cover-wIKtbkZgCXa9bZUVsOrpXgjEH3jPGY.jpg",
-"video_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-19_short_claude-code-dumber-after-an-hour_ig-8TtMK8xodNb5CpPlHKXa79oFz4g8T6.mp4",
-"permalink": null,
-"error": "container ERROR: {'status_code': 'ERROR', 'id': '17927370372423910'}",
-"posted": null,
-"published_id": null
-},
-{
 "id": "tiktok_2026-10-19_short_claude-code-dumber-after-an-hour_1792819917",
 "platform": "tiktok",
 "at": "2026-10-25T01:23:00Z",
@@ -28,48 +14,6 @@
 "published_id": null
 },
 {
-"id": "threads_2026-10-19_short_claude-code-dumber-after-an-hour_1792819918",
-"platform": "threads",
-"at": "2026-10-25T01:07:00Z",
-"status": "failed",
-"text": "If Claude Code feels dumber after an hour, it's not tired. Its context is full. My own logs: after one hour my typical session held almost 500K tokens. /context shows what fills it, /compact keeps what matters, /clear starts fresh, /resume brings the old chat back.",
-"title": null,
-"cover_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-19_short_claude-code-dumber-after-an-hour_cover-wIKtbkZgCXa9bZUVsOrpXgjEH3jPGY.jpg",
-"video_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-19_short_claude-code-dumber-after-an-hour-70tbZqiW3ERQkYM6SmSsNQ3MVBTeYE.mp4",
-"permalink": null,
-"error": "container ERROR: {'id': '18173865853473497', 'status': 'ERROR'}",
-"posted": null,
-"published_id": null
-},
-{
-"id": "facebook_2026-10-19_short_claude-code-dumber-after-an-hour_1792819919",
-"platform": "facebook",
-"at": "2026-10-25T01:07:00Z",
-"status": "failed",
-"text": "Claude Code gets worse after an hour of work. It's not tired, its context is full.\n\nI checked my own session logs: after one hour, my typical session held almost half a million tokens. Anthropic's own docs say performance drops as the context fills.\n\nWhat I do now: /context to see what fills it, /co",
-"title": "Why Claude Code Gets Dumber After an Hour",
-"cover_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-19_short_claude-code-dumber-after-an-hour_cover-wIKtbkZgCXa9bZUVsOrpXgjEH3jPGY.jpg",
-"video_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-19_short_claude-code-dumber-after-an-hour-70tbZqiW3ERQkYM6SmSsNQ3MVBTeYE.mp4",
-"permalink": null,
-"error": "facebook upload still in_progress after 10 min",
-"posted": null,
-"published_id": null
-},
-{
-"id": "x_2026-10-19_short_claude-code-dumber-after-an-hour_1792819919",
-"platform": "x",
-"at": "2026-10-25T01:07:00Z",
-"status": "failed",
-"text": "Claude Code isn't tired after an hour. Its context is full. My own logs: almost 500K tokens after one hour. /context to see it, /compact to keep what matters, /clear to start fresh.",
-"title": null,
-"cover_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-19_short_claude-code-dumber-after-an-hour_cover-wIKtbkZgCXa9bZUVsOrpXgjEH3jPGY.jpg",
-"video_url": "https://4bolhd1nssoce72o.public.blob.vercel-storage.com/zanexai/2026-10-19_short_claude-code-dumber-after-an-hour-70tbZqiW3ERQkYM6SmSsNQ3MVBTeYE.mp4",
-"permalink": null,
-"error": "x_post.mjs exit 1: 2026-10-25T02:09:36.287Z ERROR video download HTTP 403",
-"posted": null,
-"published_id": null
-},
-{
 "id": "facebook_2026-10-19_short_claude-code-dumber-after-an-hour_1792819919_r1025",
 "platform": "facebook",
 "at": "2026-10-25T02:11:00Z",
@@ -78,20 +22,6 @@
 "title": "Why Claude Code Gets Dumber After an Hour",
 "cover_url": "https://cities-eventually-nodes-stock.trycloudflare.com/claude-code-dumber-after-an-hour_cover.jpg",
 "video_url": "https://cities-eventually-nodes-stock.trycloudflare.com/claude-code-dumber-after-an-hour.mp4",
-"permalink": null,
-"error": "facebook upload still in_progress after 10 min",
-"posted": null,
-"published_id": null
-},
-{
-"id": "facebook_2026-10-19_short_skill-that-installs-skills_1792833714_r1025",
-"platform": "facebook",
-"at": "2026-10-25T01:11:00Z",
-"status": "failed",
-"text": "I stopped searching for Claude skills myself.\n\nVercel's find-skills is the most installed skill on skills.sh, 3.9 million installs. I added it with one command and asked for a YouTube thumbnail skill. It checked installs and GitHub stars, picked one and installed it in my project.\n\nThe command: npx ",
-"title": "This Claude Skill Finds and Installs Other Skills",
-"cover_url": "https://cities-eventually-nodes-stock.trycloudflare.com/skill-that-installs-skills_cover.jpg",
-"video_url": "https://cities-eventually-nodes-stock.trycloudflare.com/skill-that-installs-skills.mp4",
 "permalink": null,
 "error": "facebook upload still in_progress after 10 min",
 "posted": null,
@@ -112,20 +42,6 @@
 "published_id": "18021580841728017"
 },
 {
-"id": "instagram_2026-10-19_short_skill-that-installs-skills_1792833708_r1025",
-"platform": "instagram",
-"at": "2026-10-25T01:11:00Z",
-"status": "done",
-"text": "This skill finds other skills for you and installs them 🤯\n\nIt's Vercel's find-skills, the most installed skill on skills.sh with 3.9 million installs. I added it with one command and asked for a YouTube thumbnail skill. It checked installs, who made each one and the GitHub stars, then installed Higg",
-"title": null,
-"cover_url": "https://cities-eventually-nodes-stock.trycloudflare.com/skill-that-installs-skills_cover.jpg",
-"video_url": "https://cities-eventually-nodes-stock.trycloudflare.com/skill-that-installs-skills_ig.mp4",
-"permalink": "https://www.instagram.com/reel/De5hTkwE5jr/",
-"error": null,
-"posted": "2026-10-25T01:25:02+00:00",
-"published_id": "18127461532920566"
-},
-{
 "id": "threads_2026-10-19_short_claude-code-dumber-after-an-hour_1792819918_r1025",
 "platform": "threads",
 "at": "2026-10-25T02:11:00Z",
@@ -138,20 +54,6 @@
 "error": null,
 "posted": "2026-10-25T02:17:11+00:00",
 "published_id": "18112682984168223"
-},
-{
-"id": "threads_2026-10-19_short_skill-that-installs-skills_1792833713_r1025",
-"platform": "threads",
-"at": "2026-10-25T01:11:00Z",
-"status": "done",
-"text": "Vercel made a Claude skill that finds other skills and installs them. It's called find-skills and it has 3.9M installs on skills.sh. I asked it for a YouTube thumbnail skill. It skipped one with 2,400 installs because its repo had only 12 stars, and installed Higgsfield's instead.",
-"title": null,
-"cover_url": "https://cities-eventually-nodes-stock.trycloudflare.com/skill-that-installs-skills_cover.jpg",
-"video_url": "https://cities-eventually-nodes-stock.trycloudflare.com/skill-that-installs-skills.mp4",
-"permalink": "https://www.threads.com/@zanexai/post/De5hcDUkiDb",
-"error": null,
-"posted": "2026-10-25T01:26:07+00:00",
-"published_id": "18108674222352918"
 },
 {
 "id": "tiktok_2026-10-19_short_claude-code-dumber-after-an-hour_1792819917_r1025",
@@ -193,20 +95,6 @@
 "permalink": "https://x.com/zanexai0/status/2114179604269191452",
 "error": null,
 "posted": "2026-10-25T02:18:06+00:00",
-"published_id": "x"
-},
-{
-"id": "x_2026-10-19_short_skill-that-installs-skills_1792833714_r1025",
-"platform": "x",
-"at": "2026-10-25T01:11:00Z",
-"status": "done",
-"text": "Vercel made a Claude skill that finds other skills and installs them for you. 3.9M installs.\n\nnpx skills add https://github.com/vercel-labs/skills --skill find-skills",
-"title": null,
-"cover_url": "https://cities-eventually-nodes-stock.trycloudflare.com/skill-that-installs-skills_cover.jpg",
-"video_url": "https://cities-eventually-nodes-stock.trycloudflare.com/skill-that-installs-skills.mp4",
-"permalink": "https://x.com/zanexai0/status/2114166836199932209",
-"error": null,
-"posted": "2026-10-25T01:27:22+00:00",
 "published_id": "x"
 },
 {
