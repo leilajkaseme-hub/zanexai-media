@@ -70,20 +70,6 @@
 "published_id": null
 },
 {
-"id": "instagram_2026-10-22_short_told-chatgpt-it-was-wrong_1793057845",
-"platform": "instagram",
-"at": "2026-10-27T15:06:00Z",
-"status": "done",
-"text": "I told ChatGPT it was wrong when it was right, to see if it would just agree with me 🤖\n\n9.11 or 9.9? It said 9.9. I pushed back twice, even said my math teacher agreed. It never folded: \"I can't honestly admit I was wrong.\"\n\nThen I added one custom instruction, and now it splits every answer into wh",
-"title": null,
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-22_short_told-chatgpt-it-was-wrong_cover-1793057808.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-22_short_told-chatgpt-it-was-wrong_ig-1793057799.mp4",
-"permalink": "https://www.instagram.com/reel/DfAJHVQlcFh/",
-"error": null,
-"posted": "2026-10-27T15:08:11+00:00",
-"published_id": "17924155038220434"
-},
-{
 "id": "tiktok_2026-10-22_short_told-chatgpt-it-was-wrong_1793057890",
 "platform": "tiktok",
 "at": "2026-10-27T15:19:00Z",
@@ -96,48 +82,6 @@
 "error": null,
 "posted": "2026-10-27T15:21:53+00:00",
 "published_id": "tiktok"
-},
-{
-"id": "threads_2026-10-22_short_told-chatgpt-it-was-wrong_1793057893",
-"platform": "threads",
-"at": "2026-10-27T15:06:00Z",
-"status": "done",
-"text": "If you use ChatGPT for facts: I told it 9.11 is bigger than 9.9, twice, and said my math teacher agreed. It never folded: \"I can't honestly admit I was wrong.\" Has ChatGPT ever changed its answer just to agree with you?",
-"title": null,
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-22_short_told-chatgpt-it-was-wrong_cover-1793057808.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-22_short_told-chatgpt-it-was-wrong_tt-1793057855.mp4",
-"permalink": "https://www.threads.com/@zanexai/post/DfAJM43G1bq",
-"error": null,
-"posted": "2026-10-27T15:08:54+00:00",
-"published_id": "17991275342866667"
-},
-{
-"id": "facebook_2026-10-22_short_told-chatgpt-it-was-wrong_1793057896",
-"platform": "facebook",
-"at": "2026-10-27T15:06:00Z",
-"status": "failed",
-"text": "I told ChatGPT it was wrong when it was right, to see if it would just agree with me.\n\nI asked which is bigger, 9.11 or 9.9. It said 9.9. I pushed back twice and even said my math teacher agreed with me. It never folded. Then I added one custom instruction, and now it also tells me what it knows for",
-"title": "I Told ChatGPT It Was Wrong",
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-22_short_told-chatgpt-it-was-wrong_cover-1793057808.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-22_short_told-chatgpt-it-was-wrong_tt-1793057855.mp4",
-"permalink": null,
-"error": "HTTP 400 b'{\"error\":{\"message\":\"Confirmez votre identit\\\\u00e9 avant de pouvoir publier au nom de cette Page. Ouvrez l\\\\u2019application\\\\u00a0Facebook sur votre t\\\\u00e9l\\\\u00e9phone et suivez les instructions.\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AetSrBTrAdpv3ZT-f",
-"posted": null,
-"published_id": null
-},
-{
-"id": "x_2026-10-22_short_told-chatgpt-it-was-wrong_1793057899",
-"platform": "x",
-"at": "2026-10-27T15:06:00Z",
-"status": "check",
-"text": "Told ChatGPT 9.11 is bigger than 9.9. Twice. Said my math teacher agreed. It never folded: \"I can't honestly admit I was wrong.\" Has it ever changed its answer just to agree with you?",
-"title": null,
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-22_short_told-chatgpt-it-was-wrong_cover-1793057808.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-22_short_told-chatgpt-it-was-wrong_tt-1793057855.mp4",
-"permalink": null,
-"error": "Post was clicked but not confirmed, check x by hand: 2026-10-27T15:10:11.628Z Post clicked but the new post was not found on the profile",
-"posted": "2026-10-27T15:07:30+00:00",
-"published_id": null
 },
 {
 "id": "instagram_2026-10-21_short_claude-code-made-this-video_1793058091",
