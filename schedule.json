@@ -70,20 +70,6 @@
 "published_id": null
 },
 {
-"id": "instagram_2026-10-21_short_claude-code-made-this-video_1793058091",
-"platform": "instagram",
-"at": "2026-10-28T16:09:00Z",
-"status": "done",
-"text": "Claude Code made this video of the coffee I drank this week, and I never opened an editing app ☕\n\nIt wrote the whole video as a web page, and HyperFrames (free and open source) turned it into an MP4 in about 12 seconds. The first try had an empty first frame and a blank punchline, so it fixed both.\n",
-"title": null,
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-21_short_claude-code-made-this-video_cover-1793058055.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-21_short_claude-code-made-this-video_ig-1793058047.mp4",
-"permalink": "https://www.instagram.com/reel/DfC09CpDqrt/",
-"error": null,
-"posted": "2026-10-28T16:09:45+00:00",
-"published_id": "18199622314385093"
-},
-{
 "id": "tiktok_2026-10-21_short_claude-code-made-this-video_1793058136",
 "platform": "tiktok",
 "at": "2026-10-28T16:23:00Z",
@@ -96,48 +82,6 @@
 "error": null,
 "posted": "2026-10-28T16:28:20+00:00",
 "published_id": "tiktok"
-},
-{
-"id": "threads_2026-10-21_short_claude-code-made-this-video_1793058138",
-"platform": "threads",
-"at": "2026-10-28T16:09:00Z",
-"status": "done",
-"text": "If you still edit every video by hand: Claude Code made this 10 second video of my coffee week from one prompt. It wrote it as a web page and HyperFrames rendered it in about 12 seconds. First try had two flaws, it fixed both. What would you make a video about?",
-"title": null,
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-21_short_claude-code-made-this-video_cover-1793058055.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-21_short_claude-code-made-this-video_tt-1793058101.mp4",
-"permalink": "https://www.threads.com/@zanexai/post/DfC1DL0jvUN",
-"error": null,
-"posted": "2026-10-28T16:10:33+00:00",
-"published_id": "18098373461396332"
-},
-{
-"id": "facebook_2026-10-21_short_claude-code-made-this-video_1793058141",
-"platform": "facebook",
-"at": "2026-10-28T16:09:00Z",
-"status": "failed",
-"text": "Claude Code made this video of the coffee I drank this week, and I never opened an editing app.\n\nOne prompt: 2, 3, 1, 4, 5, 2, 6 cups, make it fun. Claude wrote it as a web page and a free tool called HyperFrames turned it into a real video in about 12 seconds. The first try had an empty first frame",
-"title": "Claude Code Made This Video",
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-21_short_claude-code-made-this-video_cover-1793058055.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-21_short_claude-code-made-this-video_tt-1793058101.mp4",
-"permalink": null,
-"error": "HTTP 400 b'{\"error\":{\"message\":\"Confirmez votre identit\\\\u00e9 avant de pouvoir publier au nom de cette Page. Ouvrez l\\\\u2019application\\\\u00a0Facebook sur votre t\\\\u00e9l\\\\u00e9phone et suivez les instructions.\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"Aevmds0hxsclISnvT",
-"posted": null,
-"published_id": null
-},
-{
-"id": "x_2026-10-21_short_claude-code-made-this-video_1793058143",
-"platform": "x",
-"at": "2026-10-28T16:09:00Z",
-"status": "done",
-"text": "Claude Code made this coffee week video from one prompt. It wrote a web page, HyperFrames rendered it in ~12 s. No editing app.",
-"title": null,
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-21_short_claude-code-made-this-video_cover-1793058055.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-21_short_claude-code-made-this-video_tt-1793058101.mp4",
-"permalink": "https://x.com/zanexai0/status/2115476566486700527",
-"error": null,
-"posted": "2026-10-28T16:11:46+00:00",
-"published_id": "x"
 },
 {
 "id": "instagram_2026-10-29_short_chatgpt-password_1793228361",
