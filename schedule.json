@@ -70,20 +70,6 @@
 "published_id": null
 },
 {
-"id": "instagram_2026-10-29_short_chatgpt-password_1793228361",
-"platform": "instagram",
-"at": "2026-10-29T17:04:00Z",
-"status": "done",
-"text": "I asked ChatGPT for a strong password in 10 new chats.\n\nEvery single one started with vR8!qZ. Logged out, 3 more times: same start. ChatGPT still called them \"Very strong\".\n\nA chatbot is not a password generator. If you want the real generator I use instead, comment PASSWORD and I'll send it to you.",
-"title": null,
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-29_short_chatgpt-password_cover-1793228325.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-29_short_chatgpt-password_ig-1793228320.mp4",
-"permalink": "https://www.instagram.com/reel/DfFgMiUAIF5/",
-"error": null,
-"posted": "2026-10-29T17:05:53+00:00",
-"published_id": "17962739106248443"
-},
-{
 "id": "tiktok_2026-10-29_short_chatgpt-password_1793228400",
 "platform": "tiktok",
 "at": "2026-10-29T17:15:00Z",
@@ -96,48 +82,6 @@
 "error": null,
 "posted": "2026-10-29T17:18:49+00:00",
 "published_id": "tiktok"
-},
-{
-"id": "threads_2026-10-29_short_chatgpt-password_1793228402",
-"platform": "threads",
-"at": "2026-10-29T17:04:00Z",
-"status": "done",
-"text": "If you ever asked ChatGPT for a password: I asked it 10 times in 10 new chats, and every one started with vR8!qZ. Logged out too. Would you have used it?",
-"title": null,
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-29_short_chatgpt-password_cover-1793228325.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-29_short_chatgpt-password_tt-1793228366.mp4",
-"permalink": "https://www.threads.com/@zanexai/post/DfFgQsKjdAt",
-"error": null,
-"posted": "2026-10-29T17:06:35+00:00",
-"published_id": "18181039069441513"
-},
-{
-"id": "facebook_2026-10-29_short_chatgpt-password_1793228406",
-"platform": "facebook",
-"at": "2026-10-29T17:04:00Z",
-"status": "failed",
-"text": "If you ever asked ChatGPT to make you a password, look at this.\n\nI asked for a strong password in 10 new chats. Every one started with the same six characters: vR8!qZ. I tried 3 more times logged out, same start. ChatGPT called them very strong.\n\nUse a real password generator, like Bitwarden's free ",
-"title": "I Asked ChatGPT for a Password",
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-29_short_chatgpt-password_cover-1793228325.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-29_short_chatgpt-password_tt-1793228366.mp4",
-"permalink": null,
-"error": "HTTP 400 b'{\"error\":{\"message\":\"Confirmez votre identit\\\\u00e9 avant de pouvoir publier au nom de cette Page. Ouvrez l\\\\u2019application\\\\u00a0Facebook sur votre t\\\\u00e9l\\\\u00e9phone et suivez les instructions.\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AevcHLEu_rFLptWsp",
-"posted": null,
-"published_id": null
-},
-{
-"id": "x_2026-10-29_short_chatgpt-password_1793228409",
-"platform": "x",
-"at": "2026-10-29T17:04:00Z",
-"status": "done",
-"text": "Asked ChatGPT for a strong password in 10 new chats. All 10 start with vR8!qZ. Logged out: same. \"Very strong\", it says.",
-"title": null,
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-29_short_chatgpt-password_cover-1793228325.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-29_short_chatgpt-password_tt-1793228366.mp4",
-"permalink": "https://x.com/zanexai0/status/2115852983753994640",
-"error": null,
-"posted": "2026-10-29T17:07:31+00:00",
-"published_id": "x"
 },
 {
 "id": "instagram_2026-10-30_short_ai-agent-pay_1793375234",
