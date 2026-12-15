@@ -70,20 +70,6 @@
 "published_id": null
 },
 {
-"id": "instagram_2026-10-30_short_claude-code-app-rebuilt_1793376610",
-"platform": "instagram",
-"at": "2026-10-31T01:00:00Z",
-"status": "done",
-"text": "Anthropic rebuilt the Claude Code desktop app 👀\n\n1. your chat starts its own helper chats, and they report back\n2. the sidebar shows what needs you, what's working, what's done\n\nThen I asked for 2 tiny apps and it built both at once.\n\nWant the full list of what changed (+ my exact prompt)? Comment H",
-"title": null,
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-30_short_claude-code-app-rebuilt_cover-1793376499.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-30_short_claude-code-app-rebuilt_ig-1793376496.mp4",
-"permalink": "https://www.instagram.com/reel/DfI7g91jzlS/",
-"error": null,
-"posted": "2026-10-31T01:02:36+00:00",
-"published_id": "18093006383291330"
-},
-{
 "id": "tiktok_2026-10-30_short_claude-code-app-rebuilt_1793376662",
 "platform": "tiktok",
 "at": "2026-10-31T01:10:00Z",
@@ -96,48 +82,6 @@
 "error": null,
 "posted": "2026-10-31T01:15:46+00:00",
 "published_id": "tiktok"
-},
-{
-"id": "threads_2026-10-30_short_claude-code-app-rebuilt_1793376664",
-"platform": "threads",
-"at": "2026-10-31T01:00:00Z",
-"status": "done",
-"text": "Anthropic rebuilt the Claude Code desktop app: your chat can now start helper chats that sit under it and report back, and the sidebar shows which chats need you, which are working and which are done. I asked for two tiny apps and it built both at once. Which one would you use first?",
-"title": null,
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-30_short_claude-code-app-rebuilt_cover-1793376499.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-30_short_claude-code-app-rebuilt_tt-1793376612.mp4",
-"permalink": "https://www.threads.com/@zanexai/post/DfI7nSvj81Q",
-"error": null,
-"posted": "2026-10-31T01:03:23+00:00",
-"published_id": "17915817075536742"
-},
-{
-"id": "facebook_2026-10-30_short_claude-code-app-rebuilt_1793376666",
-"platform": "facebook",
-"at": "2026-10-31T01:00:00Z",
-"status": "failed",
-"text": "Anthropic rebuilt the Claude Code desktop app on 15 October. Two things you notice right away:\n\n1. Your chat can start helper chats that sit under it and report back.\n2. The sidebar shows which chats need you, which are working and which are done.\n\nI asked it for two tiny apps (a tip calculator and ",
-"title": "The Claude Code App Was Rebuilt",
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-30_short_claude-code-app-rebuilt_cover-1793376499.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-30_short_claude-code-app-rebuilt_tt-1793376612.mp4",
-"permalink": null,
-"error": "HTTP 400 b'{\"error\":{\"message\":\"Confirmez votre identit\\\\u00e9 avant de pouvoir publier au nom de cette Page. Ouvrez l\\\\u2019application\\\\u00a0Facebook sur votre t\\\\u00e9l\\\\u00e9phone et suivez les instructions.\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"Aev4BNTouvwI3y7fQ",
-"posted": null,
-"published_id": null
-},
-{
-"id": "x_2026-10-30_short_claude-code-app-rebuilt_1793376668",
-"platform": "x",
-"at": "2026-10-31T01:00:00Z",
-"status": "done",
-"text": "Anthropic rebuilt the Claude Code desktop app (15 Oct): helper chats that report back, and a sidebar sorted into needs you / working / done. I asked for 2 tiny apps, it built both at once. Which would you use first? https://claude.com/docs/cowork/changelog",
-"title": null,
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-30_short_claude-code-app-rebuilt_cover-1793376499.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-10-30_short_claude-code-app-rebuilt_tt-1793376612.mp4",
-"permalink": "https://x.com/zanexai0/status/2116335377892180136",
-"error": null,
-"posted": "2026-10-31T01:04:22+00:00",
-"published_id": "x"
 },
 {
 "id": "instagram_2026-11-01_short_claude-stock-market_1793546616",
