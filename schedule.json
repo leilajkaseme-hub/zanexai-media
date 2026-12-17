@@ -98,34 +98,6 @@
 "published_id": null
 },
 {
-"id": "instagram_2026-11-01_short_ai-robot-body_1793546777_r1102",
-"platform": "instagram",
-"at": "2026-11-02T01:12:00Z",
-"status": "done",
-"text": "A video of an AI building its own robot body got 2.5M views this week. What really happened: their AI gave the ideas, robot maker Will Cogley built it, and the hands snapped off 3 seconds after power on. Which AI? The video never says.\n\nWhat AI running a real robot looks like: Anthropic let Claude s",
-"title": null,
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-01_short_ai-robot-body_cover-1793546742.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-01_short_ai-robot-body_ig-1793546734.mp4",
-"permalink": "https://www.instagram.com/reel/DfOGqFfD3VM/",
-"error": null,
-"posted": "2026-11-02T01:16:17+00:00",
-"published_id": "18144570574612248"
-},
-{
-"id": "threads_2026-11-01_short_ai-robot-body_1793547097_r1102",
-"platform": "threads",
-"at": "2026-11-02T01:12:00Z",
-"status": "done",
-"text": "\"An AI built its own robot body\" got 2.5M views. Their AI gave the ideas, a human built it, the hands snapped off 3 seconds after power on, and the video never says which AI it is. Would you let an AI design your robot?",
-"title": null,
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-01_short_ai-robot-body_cover-1793546742.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-01_short_ai-robot-body_tt-1793546784.mp4",
-"permalink": "https://www.threads.com/@zanexai/post/DfOGw8CDlqs",
-"error": null,
-"posted": "2026-11-02T01:17:03+00:00",
-"published_id": "18022071833947064"
-},
-{
 "id": "tiktok_2026-11-01_short_ai-robot-body_1793547095_r1102",
 "platform": "tiktok",
 "at": "2026-11-02T01:22:00Z",
@@ -138,20 +110,6 @@
 "error": null,
 "posted": "2026-11-02T01:24:10+00:00",
 "published_id": "tiktok"
-},
-{
-"id": "x_2026-11-01_short_ai-robot-body_1793547102_r1102",
-"platform": "x",
-"at": "2026-11-02T01:12:00Z",
-"status": "done",
-"text": "\"AI built its own robot body\": the AI gave ideas, a human built it, the hands snapped off in 3 seconds. Meanwhile Claude set up a real robot dog alone, about 20x faster than the best human team, and still couldn't fetch a beach ball. Would you let an AI design your robot?",
-"title": null,
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-01_short_ai-robot-body_cover-1793546742.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-01_short_ai-robot-body_tt-1793546784.mp4",
-"permalink": "https://x.com/zanexai0/status/2117063564230099405",
-"error": null,
-"posted": "2026-11-02T01:17:55+00:00",
-"published_id": "x"
 },
 {
 "id": "instagram_2026-11-02_short_claude-game_1793644154",
