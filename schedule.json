@@ -70,20 +70,6 @@
 "published_id": null
 },
 {
-"id": "instagram_2026-11-02_short_claude-screenshot-app_1793745303",
-"platform": "instagram",
-"at": "2026-11-03T23:30:00Z",
-"status": "done",
-"text": "I gave Claude Code one screenshot of the iPhone calculator and one prompt. 81 seconds later: one file, almost the same app, and it really works (12 × 7 = 84). The one funny miss: it copied the clock too, so it's stuck at 9:41 forever.\n\nWant the exact prompt? Comment CLONE and I'll send it to you.\n\n#",
-"title": null,
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-02_short_claude-screenshot-app_cover-1793745265.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-02_short_claude-screenshot-app_ig-1793745250.mp4",
-"permalink": "https://www.instagram.com/reel/DfTEozkD2_G/",
-"error": null,
-"posted": "2026-11-03T23:34:48+00:00",
-"published_id": "18115045376177069"
-},
-{
 "id": "tiktok_2026-11-02_short_claude-screenshot-app_1793745350",
 "platform": "tiktok",
 "at": "2026-11-03T23:40:00Z",
@@ -96,48 +82,6 @@
 "error": "Post was clicked but not confirmed, check tiktok by hand: 2026-11-03T23:42:57.605Z UNCLEAR after Post was clicked: TikTok said it could not post",
 "posted": "2026-11-03T23:42:09+00:00",
 "published_id": null
-},
-{
-"id": "threads_2026-11-02_short_claude-screenshot-app_1793745353",
-"platform": "threads",
-"at": "2026-11-03T23:30:00Z",
-"status": "done",
-"text": "I gave Claude Code one screenshot of the iPhone calculator. 81 seconds later it handed me one HTML file: almost the same app, and it works. Funny miss: it copied the clock, so it's stuck at 9:41 forever. Could you tell which one is real?",
-"title": null,
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-02_short_claude-screenshot-app_cover-1793745265.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-02_short_claude-screenshot-app_tt-1793745310.mp4",
-"permalink": "https://www.threads.com/@zanexai/post/DfTEvaGSjcb",
-"error": null,
-"posted": "2026-11-03T23:35:34+00:00",
-"published_id": "18350106142283252"
-},
-{
-"id": "facebook_2026-11-02_short_claude-screenshot-app_1793745356",
-"platform": "facebook",
-"at": "2026-11-03T23:30:00Z",
-"status": "late",
-"text": "I gave Claude Code one screenshot of an app: Apple's own picture of the iPhone calculator. One prompt, one try. 81 seconds later it handed me one file. Side by side it's almost the same app, and it really works: 12 × 7 = 84. The one funny miss: it copied the status bar too, so the clock is stuck at ",
-"title": "Claude Code Rebuilt an App From One Screenshot",
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-02_short_claude-screenshot-app_cover-1793745265.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-02_short_claude-screenshot-app_tt-1793745310.mp4",
-"permalink": null,
-"error": "due 2026-11-03T23:30:00Z, still not posted 6 h later: held, not posted",
-"posted": null,
-"published_id": null
-},
-{
-"id": "x_2026-11-02_short_claude-screenshot-app_1793745359",
-"platform": "x",
-"at": "2026-11-03T23:30:00Z",
-"status": "done",
-"text": "I gave Claude Code one screenshot of the iPhone calculator. One prompt, 81 seconds, one HTML file: almost the same app, and it works. It even copied the clock, stuck at 9:41 forever. Could you tell which one is real?",
-"title": null,
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-02_short_claude-screenshot-app_cover-1793745265.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-02_short_claude-screenshot-app_tt-1793745310.mp4",
-"permalink": "https://x.com/zanexai0/status/2117762961779339299",
-"error": null,
-"posted": "2026-11-03T23:37:06+00:00",
-"published_id": "x"
 },
 {
 "id": "instagram_2026-11-03_short_vinted-tunnel_1793745647",
