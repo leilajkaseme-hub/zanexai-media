@@ -70,20 +70,6 @@
 "published_id": null
 },
 {
-"id": "tiktok_2026-11-05_short_claude-engine_1793917147",
-"platform": "tiktok",
-"at": "2026-11-05T23:25:00Z",
-"status": "done",
-"text": "asked claude how an engine works and it just… built one 🤯 floor it, cut the spark, it dies. what should I make it build next? #claudecode #ai #claude #engine #learnontiktok",
-"title": null,
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-05_short_claude-engine_cover-1793917043.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-05_short_claude-engine_tt-1793917095.mp4",
-"permalink": "https://www.tiktok.com/@zanexai/video/7704833437823257878",
-"error": null,
-"posted": "2026-11-05T23:29:18+00:00",
-"published_id": "tiktok"
-},
-{
 "id": "instagram_2026-11-07_short_photo-location_1793918016",
 "platform": "instagram",
 "at": "2026-11-07T23:00:00Z",
@@ -563,14 +549,14 @@
 "id": "x_2026-12-18_short_5-design-plugins_1797797999",
 "platform": "x",
 "at": "2026-12-20T23:07:00Z",
-"status": "pending",
+"status": "done",
 "text": "If Claude made your website, your customers already know.\nI tested 5 free design plugins on the same page. My winner: Unslop https://github.com/heydamir/unslop\nAlso tried: Impeccable, Taste Skill, Hallmark, Astryx (Meta).",
 "title": null,
 "cover_url": null,
 "video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-12-18_short_5-design-plugins-1797797942.mp4",
-"permalink": null,
-"error": "x_post.mjs exit 1: 2026-12-20T23:13:36.609Z ERROR X Chrome profile not reachable on port 9364",
-"posted": null,
-"published_id": null
+"permalink": "https://x.com/zanexai0/status/2134793661242347978",
+"error": null,
+"posted": "2026-12-20T23:31:32+00:00",
+"published_id": "x"
 }
 ]
