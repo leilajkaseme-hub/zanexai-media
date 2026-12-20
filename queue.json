@@ -13,5 +13,17 @@
 "thumb_offset_ms": 1000,
 "location_id": "108424279189115",
 "audio_name": "Zane AI original audio"
+},
+{
+"id": "tiktok_2026-12-18_short_5-design-plugins_1797797995",
+"platform": "tiktok",
+"at": "2026-12-20T23:17:00Z",
+"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-12-18_short_5-design-plugins-1797797942.mp4",
+"text": "if claude made your website, your customers already know. i tested 5 free design plugins on the same page: impeccable, taste skill, hallmark, astryx, unslop. my winner: unslop. all free on github #ai #claudecode #webdesign #tech",
+"status": "pending",
+"max_tries": 2,
+"source": "/Users/theo/Downloads/CAPCUT/daily/2026-12-18_short_5-design-plugins",
+"approved": true,
+"synthetic": false
 }
 ]
