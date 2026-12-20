@@ -611,7 +611,7 @@
 "cover_url": null,
 "video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-12-18_short_5-design-plugins-1797797942.mp4",
 "permalink": null,
-"error": null,
+"error": "Facebook asks to confirm your identity before the Zane AI Page can post. Open the Facebook app on your phone and follow the steps. Facebook posts wait until then, none are lost.",
 "posted": null,
 "published_id": null
 },
@@ -625,7 +625,7 @@
 "cover_url": null,
 "video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-12-18_short_5-design-plugins-1797797942.mp4",
 "permalink": null,
-"error": null,
+"error": "x_post.mjs exit 1: 2026-12-20T23:13:36.609Z ERROR X Chrome profile not reachable on port 9364",
 "posted": null,
 "published_id": null
 }
