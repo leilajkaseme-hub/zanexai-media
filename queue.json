@@ -38,5 +38,18 @@
 "approved": true,
 "synthetic": false,
 "alt_text": "A small bike shop on a rainy night with a plain website glowing in its window. Five free Claude design plugins each rebuild the same bike shop page: a pink bike lane, real bike photos, a printed poster look, a blue model kit, and a bike on a repair stand with a tag."
+},
+{
+"id": "facebook_2026-12-18_short_5-design-plugins_1797797998",
+"platform": "facebook",
+"at": "2026-12-20T23:07:00Z",
+"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-12-18_short_5-design-plugins-1797797942.mp4",
+"text": "If Claude made your website, your customers already know.\n\nI asked Claude Code for the same bike shop page six times: once alone, then with five free design plugins.\n\nThe 5 free plugins:\n1. Impeccable: https://github.com/pbakaus/impeccable\n2. Taste Skill: https://github.com/Leonxlnx/taste-skill\n3. Hallmark: https://github.com/Nutlope/hallmark\n4. Astryx (Meta): https://github.com/meta/astryx\n5. Unslop (my winner): https://github.com/heydamir/unslop\n\nDid they fix the sameness, or just move it?",
+"status": "pending",
+"max_tries": 2,
+"source": "/Users/theo/Downloads/CAPCUT/daily/2026-12-18_short_5-design-plugins",
+"approved": true,
+"synthetic": false,
+"title": "The 5 Best Free Claude Plugins to Stop AI-Looking Websites"
 }
 ]
