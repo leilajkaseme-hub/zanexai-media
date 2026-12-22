@@ -70,20 +70,6 @@
 "published_id": null
 },
 {
-"id": "instagram_2026-11-07_short_photo-location_1793918016",
-"platform": "instagram",
-"at": "2026-11-07T23:00:00Z",
-"status": "done",
-"text": "I gave Claude 3 strangers' photos. No caption, no GPS, no web search. Where were they taken?\n\nLisbon: 285 m off. Reykjavik: 577 m, and it read the house number. Kyoto: 3.7 km, but its backup guess was 194 m.\n\nComment PHOTO and I'll send you the exact sentence.\n\nPhotos: Maria Eklind, Vera de Kok, Ser",
-"title": null,
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-07_short_photo-location_cover-1793917977.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-07_short_photo-location_ig-1793917922.mp4",
-"permalink": "https://www.instagram.com/reel/DfdUTA3jiqc/",
-"error": null,
-"posted": "2026-11-07T23:04:03+00:00",
-"published_id": "17951361537342415"
-},
-{
 "id": "tiktok_2026-11-07_short_photo-location_1793918217",
 "platform": "tiktok",
 "at": "2026-11-07T23:10:00Z",
@@ -96,48 +82,6 @@
 "error": null,
 "posted": "2026-11-07T23:12:10+00:00",
 "published_id": "tiktok"
-},
-{
-"id": "threads_2026-11-07_short_photo-location_1793918221",
-"platform": "threads",
-"at": "2026-11-07T23:00:00Z",
-"status": "done",
-"text": "I gave Claude 3 strangers' photos with no location data and web search off. Lisbon: 285 m off. Reykjavik: 577 m, and it read the house number. Kyoto: 3.7 km, backup guess 194 m. Would you still post photos online?",
-"title": null,
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-07_short_photo-location_cover-1793917977.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-07_short_photo-location_tt-1793918021.mp4",
-"permalink": "https://www.threads.com/@zanexai/post/DfdWg8ctFlY",
-"error": null,
-"posted": "2026-11-07T23:23:19+00:00",
-"published_id": "17882545815548140"
-},
-{
-"id": "facebook_2026-11-07_short_photo-location_1793918224",
-"platform": "facebook",
-"at": "2026-11-07T23:00:00Z",
-"status": "late",
-"text": "I gave Claude three strangers' photos. No caption, no location data, no web search. One question: where was this taken?\n\nLisbon: 285 metres from the real spot. Reykjavik: 577 metres, and it read the house number from the door. Kyoto: its first guess was 3.7 km off, its backup guess 194 m.\n\nWould you",
-"title": "I Gave Claude a Stranger's Photo. Can It Find the Street?",
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-07_short_photo-location_cover-1793917977.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-07_short_photo-location_tt-1793918021.mp4",
-"permalink": null,
-"error": "due 2026-11-07T23:00:00Z, still not posted 6 h later: held, not posted",
-"posted": null,
-"published_id": null
-},
-{
-"id": "x_2026-11-07_short_photo-location_1793918227",
-"platform": "x",
-"at": "2026-11-07T23:00:00Z",
-"status": "done",
-"text": "Gave Claude 3 strangers' photos, no GPS, no web search. Lisbon 285 m off. Reykjavik 577 m (it read the house number). Kyoto 3.7 km, backup guess 194 m. Would you still post photos online?",
-"title": null,
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-07_short_photo-location_cover-1793917977.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-07_short_photo-location_tt-1793918021.mp4",
-"permalink": "https://x.com/zanexai0/status/2119204591648608683",
-"error": null,
-"posted": "2026-11-07T23:05:37+00:00",
-"published_id": "x"
 },
 {
 "id": "instagram_2026-11-08_short_claude-computer_1793927653",
