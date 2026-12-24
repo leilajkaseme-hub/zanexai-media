@@ -230,5 +230,18 @@
 "source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2026-12-28_short_sonnet-costs-more",
 "approved": true,
 "synthetic": true
+},
+{
+"id": "facebook_2026-12-28_short_sonnet-costs-more_1798152387",
+"platform": "facebook",
+"at": "2026-12-28T23:11:00Z",
+"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-12-28_short_sonnet-costs-more_tt-1798152315.mp4",
+"text": "The token price of Claude Sonnet 5.6 did not change. But on one coding test, a task went from 37 to 59 cents. On low effort it is 48. The new one also scores three times higher.\n\nThe setting: in Claude Code, type /effort and choose low\nAnthropic's own numbers: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\nHow effort works: https://platform.claude.com/docs/en/build-with-claude/effort\n\nMy face and voice in this video are made with AI.\n\n#claude #claudecode #ai",
+"status": "pending",
+"max_tries": 2,
+"source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2026-12-28_short_sonnet-costs-more",
+"approved": true,
+"synthetic": true,
+"title": "Claude Costs More Now and the Price Never Moved"
 }
 ]
