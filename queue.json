@@ -461,5 +461,17 @@
 "thumb_offset_ms": 872,
 "location_id": "108424279189115",
 "audio_name": "Zane AI original audio"
+},
+{
+"id": "tiktok_2027-01-02_short_closet_1798186975",
+"platform": "tiktok",
+"at": "2027-01-02T23:19:00Z",
+"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2027-01-02_short_closet_tt-1798186909.mp4",
+"text": "My prompt, paste it into Claude:\nMake me a closet app for my phone: all my clothes cut out on a clean background, a button that picks my outfit for today's weather, a way to add a photo of my own clothes, and a packing list that fills a suitcase when I tell it how many days I am away.\n\nYou can build it on the free Claude plan. To save your clothes inside it, you need a paid one.\n\n#claude #ai #outfit",
+"status": "pending",
+"max_tries": 2,
+"source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2027-01-02_short_closet",
+"approved": true,
+"synthetic": true
 }
 ]
