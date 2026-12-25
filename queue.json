@@ -269,5 +269,17 @@
 "thumb_offset_ms": 1528,
 "location_id": "108424279189115",
 "audio_name": "Zane AI original audio"
+},
+{
+"id": "tiktok_2026-12-30_short_gpt-live_1798186530",
+"platform": "tiktok",
+"at": "2026-12-30T23:20:00Z",
+"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-12-30_short_gpt-live_tt-1798186449.mp4",
+"text": "ChatGPT voice can now see your camera or your phone screen while you talk. Paid plans, iPhone and Android. It can miss fast things.\n\nHow to turn it on: https://help.openai.com/en/articles/20001274\nOpenAI's announcement: https://openai.com/index/introducing-gpt-live-1-2/\n\nMy face and voice in this video are made with AI.\n\n#chatgpt #openai #ai",
+"status": "pending",
+"max_tries": 2,
+"source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2026-12-30_short_gpt-live",
+"approved": true,
+"synthetic": true
 }
 ]
