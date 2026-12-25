@@ -498,5 +498,17 @@
 "approved": true,
 "synthetic": true,
 "title": "Stop Buying Clothes. You Already Own 40 Outfits"
+},
+{
+"id": "x_2027-01-02_short_closet_1798186981",
+"platform": "x",
+"at": "2027-01-02T23:08:00Z",
+"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2027-01-02_short_closet_tt-1798186909.mp4",
+"text": "One prompt in Claude made me a closet app: 21 pieces, 40 outfits, and a suitcase that packs itself.",
+"status": "pending",
+"max_tries": 2,
+"source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2027-01-02_short_closet",
+"approved": true,
+"synthetic": true
 }
 ]
