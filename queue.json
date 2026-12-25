@@ -562,5 +562,17 @@
 "approved": true,
 "synthetic": true,
 "title": "You Still Only Have the Weather on Your Home Screen?"
+},
+{
+"id": "x_2027-01-03_short_iphone-widgets_1798187162",
+"platform": "x",
+"at": "2027-01-03T23:09:00Z",
+"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2027-01-03_short_iphone-widgets_tt-1798187089.mp4",
+"text": "Claude can build a widget for your phone from one prompt. Beta on Pro, Max and Ultra, for iOS 26.4 or later and Android 12 or later.\nhttps://claude.com/blog/make-widgets",
+"status": "pending",
+"max_tries": 2,
+"source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2027-01-03_short_iphone-widgets",
+"approved": true,
+"synthetic": true
 }
 ]
