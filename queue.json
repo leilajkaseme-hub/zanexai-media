@@ -397,5 +397,17 @@
 "thumb_offset_ms": 1121,
 "location_id": "108424279189115",
 "audio_name": "Zane AI original audio"
+},
+{
+"id": "tiktok_2027-01-01_short_rattle_1798186823",
+"platform": "tiktok",
+"at": "2027-01-01T23:29:00Z",
+"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2027-01-01_short_rattle_tt-1798186772.mp4",
+"text": "I sent one cent I did not have, and my test app gave me 184 quadrillion dollars. Rattle, Anthropic's own programming language, stops that bug before the app exists. It is a research preview.\n\nThe repo: https://github.com/anthropics/rattle\nMy test: a transfer of one cent with zero in the account. The optimized Rust build gave 18446744073709551615 cents. The normal Rust build stops with an error.\n\nMy face and voice in this video are made with AI.\n\n#claude #programming #rust",
+"status": "pending",
+"max_tries": 2,
+"source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2027-01-01_short_rattle",
+"approved": true,
+"synthetic": true
 }
 ]
