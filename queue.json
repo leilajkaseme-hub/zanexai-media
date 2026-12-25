@@ -382,5 +382,20 @@
 "source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2026-12-31_short_3d-builds",
 "approved": true,
 "synthetic": true
+},
+{
+"id": "instagram_2027-01-01_short_rattle_1798186769",
+"platform": "instagram",
+"at": "2027-01-01T23:10:00Z",
+"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2027-01-01_short_rattle_ig-1798186703.mp4",
+"text": "Comment RATTLE and I'll send you the code and my test.\n\nI sent one cent I did not have, and my test app gave me 184 quadrillion dollars. Rattle, Anthropic's own programming language, stops that bug before the app exists. It is a research preview.\n\nMy face and voice in this video are made with AI.\n\n#claude #programming #rust",
+"status": "pending",
+"max_tries": 2,
+"source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2027-01-01_short_rattle",
+"approved": true,
+"synthetic": true,
+"thumb_offset_ms": 1121,
+"location_id": "108424279189115",
+"audio_name": "Zane AI original audio"
 }
 ]
