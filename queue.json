@@ -306,5 +306,17 @@
 "approved": true,
 "synthetic": true,
 "title": "Stop Typing to ChatGPT. It Can See You Now"
+},
+{
+"id": "x_2026-12-30_short_gpt-live_1798186535",
+"platform": "x",
+"at": "2026-12-30T23:07:00Z",
+"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-12-30_short_gpt-live_tt-1798186449.mp4",
+"text": "ChatGPT voice can now see your camera or your phone screen while you talk. Paid plans, iPhone and Android. It can miss fast things.\nhttps://help.openai.com/en/articles/20001274",
+"status": "pending",
+"max_tries": 2,
+"source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2026-12-30_short_gpt-live",
+"approved": true,
+"synthetic": true
 }
 ]
