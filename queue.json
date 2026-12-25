@@ -446,5 +446,20 @@
 "source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2027-01-01_short_rattle",
 "approved": true,
 "synthetic": true
+},
+{
+"id": "instagram_2027-01-02_short_closet_1798186906",
+"platform": "instagram",
+"at": "2027-01-02T23:08:00Z",
+"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2027-01-02_short_closet_ig-1798186837.mp4",
+"text": "Comment CLOSET and I'll send you the exact prompt.\n\n21 pieces of clothes, 40 outfits. An AI found them, I only gave it one prompt.\n\nMy face and voice in this video are made with AI. The clothes in the app are drawn, for the test.\n\n#claude #ai #outfit",
+"status": "pending",
+"max_tries": 2,
+"source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2027-01-02_short_closet",
+"approved": true,
+"synthetic": true,
+"thumb_offset_ms": 872,
+"location_id": "108424279189115",
+"audio_name": "Zane AI original audio"
 }
 ]
