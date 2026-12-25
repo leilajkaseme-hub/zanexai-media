@@ -525,5 +525,17 @@
 "thumb_offset_ms": 1182,
 "location_id": "108424279189115",
 "audio_name": "Zane AI original audio"
+},
+{
+"id": "tiktok_2027-01-03_short_iphone-widgets_1798187156",
+"platform": "tiktok",
+"at": "2027-01-03T23:24:00Z",
+"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2027-01-03_short_iphone-widgets_tt-1798187089.mp4",
+"text": "Claude can build a widget for your phone from one prompt. Beta on Pro, Max and Ultra, for iOS 26.4 or later and Android 12 or later.\n\nA prompt to start with: Make me a widget with my next meeting and a button to join it.\nAll the steps: https://claude.com/blog/make-widgets\niPhone help: https://support.claude.com/en/articles/18999074\nAndroid help: https://support.claude.com/en/articles/18999073\n\nMy face and voice in this video are made with AI.\n\n#claude #iphone #android",
+"status": "pending",
+"max_tries": 2,
+"source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2027-01-03_short_iphone-widgets",
+"approved": true,
+"synthetic": true
 }
 ]
