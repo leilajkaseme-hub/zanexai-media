@@ -70,20 +70,6 @@
 "published_id": null
 },
 {
-"id": "instagram_2026-11-10_short_claude-breaks-in_1793928353",
-"platform": "instagram",
-"at": "2026-11-10T23:00:00Z",
-"status": "done",
-"text": "One Claude built my app. A second Claude tried to hack it: 11 attacks in 68 seconds.\nIt could not get in, but it still found one real problem.\n\nWould you trust an app that AI built and AI checked?\n\n#ai #claudecode #cybersecurity #tech",
-"title": null,
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-10_short_claude-breaks-in_cover-1793928319.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-10_short_claude-breaks-in_ig-1793928303.mp4",
-"permalink": "https://www.instagram.com/reel/DflCYVytWGH/",
-"error": null,
-"posted": "2026-11-10T23:01:14+00:00",
-"published_id": "18128517887314194"
-},
-{
 "id": "tiktok_2026-11-10_short_claude-breaks-in_1793928410",
 "platform": "tiktok",
 "at": "2026-11-10T23:10:00Z",
@@ -96,48 +82,6 @@
 "error": null,
 "posted": "2026-11-10T23:15:24+00:00",
 "published_id": "tiktok"
-},
-{
-"id": "threads_2026-11-10_short_claude-breaks-in_1793928412",
-"platform": "threads",
-"at": "2026-11-10T23:00:00Z",
-"status": "done",
-"text": "One Claude built my app, a second Claude tried to hack it: 11 attacks, 68 seconds, locked out, no way in. It still found one real problem.\nWould you trust an app AI built and AI checked?",
-"title": null,
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-10_short_claude-breaks-in_cover-1793928319.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-10_short_claude-breaks-in_tt-1793928355.mp4",
-"permalink": "https://www.threads.com/@zanexai/post/DflCdrkSyEc",
-"error": null,
-"posted": "2026-11-10T23:01:54+00:00",
-"published_id": "18142180261628415"
-},
-{
-"id": "facebook_2026-11-10_short_claude-breaks-in_1793928414",
-"platform": "facebook",
-"at": "2026-11-10T23:00:00Z",
-"status": "late",
-"text": "People ship apps built by AI every day. Are they safe? I made one Claude build a notes app and a second Claude try to hack it.\n11 attacks in 68 seconds, locked out after 5 wrong passwords, no way in. But it still found one real problem: no HTTPS.\n\nWould you trust an app that AI built and AI checked,",
-"title": "I Made One Claude Try to Hack Another",
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-10_short_claude-breaks-in_cover-1793928319.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-10_short_claude-breaks-in_tt-1793928355.mp4",
-"permalink": null,
-"error": "due 2026-11-10T23:00:00Z, still not posted 6 h later: held, not posted",
-"posted": null,
-"published_id": null
-},
-{
-"id": "x_2026-11-10_short_claude-breaks-in_1793928416",
-"platform": "x",
-"at": "2026-11-10T23:00:00Z",
-"status": "done",
-"text": "One Claude built my app, another tried to hack it: 11 attacks, 68 s, no way in, one real fix found.\nWould you trust an app AI built and AI checked?",
-"title": null,
-"cover_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-10_short_claude-breaks-in_cover-1793928319.jpg",
-"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-11-10_short_claude-breaks-in_tt-1793928355.mp4",
-"permalink": "https://x.com/zanexai0/status/2120291102208983288",
-"error": null,
-"posted": "2026-11-10T23:03:01+00:00",
-"published_id": "x"
 },
 {
 "id": "instagram_2026-11-11_short_receipt-split_1793928647",
