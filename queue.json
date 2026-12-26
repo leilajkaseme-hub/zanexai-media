@@ -653,5 +653,17 @@
 "thumb_offset_ms": 1260,
 "location_id": "108424279189115",
 "audio_name": "Zane AI original audio"
+},
+{
+"id": "tiktok_2027-01-05_short_top-skills-2026_1798273083",
+"platform": "tiktok",
+"at": "2027-01-05T23:29:00Z",
+"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2027-01-05_short_top-skills-2026_tt-1798273016.mp4",
+"text": "The five most installed AI skills, one per project, counted on skills.sh on 24 December 2026.\n\n1. Find skills: https://www.skills.sh/vercel-labs/skills/find-skills\n2. Agent browser: https://www.skills.sh/vercel-labs/agent-browser/agent-browser\n3. HyperFrames: https://www.skills.sh/heygen-com/hyperframes/hyperframes\n4. Grill me: https://www.skills.sh/mattpocock/skills/grill-me\n5. Frontend design: https://www.skills.sh/anthropics/skills/frontend-design\nRead a skill before you install it. One safety check failed number one.\n\nMy face and voice in this video are made with AI.\n\n#claude #claudecode #aiskills",
+"status": "pending",
+"max_tries": 2,
+"source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2027-01-05_short_top-skills-2026",
+"approved": true,
+"synthetic": true
 }
 ]
