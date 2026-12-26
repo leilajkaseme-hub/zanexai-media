@@ -690,5 +690,17 @@
 "approved": true,
 "synthetic": true,
 "title": "You're Using Claude Without Skills. Install These 5"
+},
+{
+"id": "x_2027-01-05_short_top-skills-2026_1798273090",
+"platform": "x",
+"at": "2027-01-05T23:10:00Z",
+"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2027-01-05_short_top-skills-2026_tt-1798273016.mp4",
+"text": "The five most installed AI skills, one per project, counted on skills.sh on 24 December 2026.\nhttps://www.skills.sh/vercel-labs/skills/find-skills",
+"status": "pending",
+"max_tries": 2,
+"source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2027-01-05_short_top-skills-2026",
+"approved": true,
+"synthetic": true
 }
 ]
