@@ -882,5 +882,17 @@
 "approved": true,
 "synthetic": true,
 "title": "Google Has All Your Photos. This Free Copy Runs at Home"
+},
+{
+"id": "x_2027-01-08_short_free-google-photos_1798273905",
+"platform": "x",
+"at": "2027-01-08T23:03:00Z",
+"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2027-01-08_short_free-google-photos_tt-1798273816.mp4",
+"text": "Immich is a free copy of Google Photos that runs on your own computer. It will probably not save you money, and you need your own backups.\nhttps://demo.immich.app",
+"status": "pending",
+"max_tries": 2,
+"source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2027-01-08_short_free-google-photos",
+"approved": true,
+"synthetic": true
 }
 ]
