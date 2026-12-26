@@ -766,5 +766,20 @@
 "source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2027-01-06_short_claude-locked",
 "approved": true,
 "synthetic": true
+},
+{
+"id": "instagram_2027-01-07_short_mac-mini-offline_1798273627",
+"platform": "instagram",
+"at": "2027-01-07T23:10:00Z",
+"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2027-01-07_short_mac-mini-offline_ig-1798273301.mp4",
+"text": "Comment OFFLINE and I'll send you the free tool and the exact model.\n\nA 95 billion AI on my Mac mini with 24 GB of memory, internet blocked for the program. Slow, 4 to 8 tokens a second, but it answers.\n\nMy face and voice in this video are made with AI.\n\n#localai #macmini #ai",
+"status": "pending",
+"max_tries": 2,
+"source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2027-01-07_short_mac-mini-offline",
+"approved": true,
+"synthetic": true,
+"thumb_offset_ms": 2055,
+"location_id": "108424279189115",
+"audio_name": "Zane AI original audio"
 }
 ]
