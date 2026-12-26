@@ -626,5 +626,17 @@
 "approved": true,
 "synthetic": true,
 "title": "You'll Never Watch That Tutorial. Give It to Claude"
+},
+{
+"id": "x_2027-01-04_short_claude-watches-youtube_1798272935",
+"platform": "x",
+"at": "2027-01-04T23:08:00Z",
+"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2027-01-04_short_claude-watches-youtube_tt-1798272849.mp4",
+"text": "A free tool lets Claude go through a tutorial for you. It reads the captions and looks at pictures of the screen.\nhttps://github.com/JensHeitmann/youtube-to-agent",
+"status": "pending",
+"max_tries": 2,
+"source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2027-01-04_short_claude-watches-youtube",
+"approved": true,
+"synthetic": true
 }
 ]
