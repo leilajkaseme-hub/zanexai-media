@@ -1358,6 +1358,13 @@
 "posted": "2026-12-25T23:18:44+00:00"
 },
 {
+"id": "facebook_2026-12-25_short_goals-2027_1798152026",
+"status": "failed",
+"permalink": null,
+"error": "late: due 2026-12-25T23:13:00Z, still not posted 6 h later: held, not posted",
+"posted": null
+},
+{
 "id": "x_2026-12-25_short_goals-2027_1798152028",
 "status": "done",
 "permalink": "https://x.com/zanexai0/status/2136602913602523409",
