@@ -261,7 +261,7 @@
 "cover_url": null,
 "video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-12-26_short_ai-daughter_tt-1798152122.mp4",
 "permalink": null,
-"error": null,
+"error": "Facebook asks to confirm your identity before the Zane AI Page can post. Open the Facebook app on your phone and follow the steps. Facebook posts wait until then, none are lost.",
 "posted": null,
 "published_id": null
 },
@@ -269,15 +269,15 @@
 "id": "x_2026-12-26_short_ai-daughter_1798152197",
 "platform": "x",
 "at": "2026-12-26T23:14:00Z",
-"status": "pending",
+"status": "done",
 "text": "OpenAI's AI agents trained a tiny AI, called it their daughter and planned a wedding. The full report:\nhttps://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
 "title": null,
 "cover_url": null,
 "video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-12-26_short_ai-daughter_tt-1798152122.mp4",
-"permalink": null,
+"permalink": "https://x.com/zanexai0/status/2136964758255366397",
 "error": null,
-"posted": null,
-"published_id": null
+"posted": "2026-12-26T23:18:10+00:00",
+"published_id": "x"
 },
 {
 "id": "instagram_2026-12-28_short_sonnet-costs-more_1798152312",
