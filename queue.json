@@ -574,5 +574,20 @@
 "source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2027-01-03_short_iphone-widgets",
 "approved": true,
 "synthetic": true
+},
+{
+"id": "instagram_2027-01-04_short_claude-watches-youtube_1798272847",
+"platform": "instagram",
+"at": "2027-01-04T23:08:00Z",
+"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2027-01-04_short_claude-watches-youtube_ig-1798272763.mp4",
+"text": "Comment TUTORIAL and I'll send you the free tool.\n\nA free tool lets Claude go through a tutorial for you. It reads the captions and looks at pictures of the screen.\n\nMy face and voice in this video are made with AI.\n\n#claude #claudecode #youtube",
+"status": "pending",
+"max_tries": 2,
+"source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2027-01-04_short_claude-watches-youtube",
+"approved": true,
+"synthetic": true,
+"thumb_offset_ms": 1179,
+"location_id": "108424279189115",
+"audio_name": "Zane AI original audio"
 }
 ]
