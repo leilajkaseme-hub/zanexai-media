@@ -781,5 +781,17 @@
 "thumb_offset_ms": 2055,
 "location_id": "108424279189115",
 "audio_name": "Zane AI original audio"
+},
+{
+"id": "tiktok_2027-01-07_short_mac-mini-offline_1798273712",
+"platform": "tiktok",
+"at": "2027-01-07T23:20:00Z",
+"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2027-01-07_short_mac-mini-offline_tt-1798273630.mp4",
+"text": "A 95 billion AI on my Mac mini with 24 GB of memory, internet blocked for the program. Slow, 4 to 8 tokens a second, but it answers.\n\nThe free tool: https://github.com/magnitudedev/magnitude\nDownload: https://magnitude.dev/download\nModel: Mistral 5 Nano 95B, 2-bit, 33.1 GB. If the first start keeps restarting: magnitude models context MODEL_ID 32k\n\nMy face and voice in this video are made with AI.\n\n#localai #macmini #ai",
+"status": "pending",
+"max_tries": 2,
+"source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2027-01-07_short_mac-mini-offline",
+"approved": true,
+"synthetic": true
 }
 ]
