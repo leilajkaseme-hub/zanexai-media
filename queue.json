@@ -741,5 +741,18 @@
 "source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2027-01-06_short_claude-locked",
 "approved": true,
 "synthetic": true
+},
+{
+"id": "facebook_2027-01-06_short_claude-locked_1798273289",
+"platform": "facebook",
+"at": "2027-01-06T23:10:00Z",
+"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2027-01-06_short_claude-locked_tt-1798273202.mp4",
+"text": "One old line, asking Claude to write out all its thinking, can now make it refuse your work. Your account is fine, it is only that one message.\n\nThe official page: https://support.claude.com/en/articles/16049681-why-claude-switched-models-in-your-conversation-with-opus-models\nThe fix: in Claude Code type /doctor prompt-audit, or change the line to: tell me in short what you changed and why\nThe Hi report: https://github.com/anthropics/claude-code/issues/87640\n\nMy face and voice in this video are made with AI.\n\n#claude #claudecode #ai",
+"status": "pending",
+"max_tries": 2,
+"source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2027-01-06_short_claude-locked",
+"approved": true,
+"synthetic": true,
+"title": "Delete This Line From Your Claude Prompts"
 }
 ]
