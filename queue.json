@@ -601,5 +601,17 @@
 "source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2027-01-04_short_claude-watches-youtube",
 "approved": true,
 "synthetic": true
+},
+{
+"id": "threads_2027-01-04_short_claude-watches-youtube_1798272931",
+"platform": "threads",
+"at": "2027-01-04T23:08:00Z",
+"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2027-01-04_short_claude-watches-youtube_tt-1798272849.mp4",
+"text": "A free tool lets Claude go through a tutorial for you. It reads the captions and looks at pictures of the screen.\n\nThe free tool: https://github.com/JensHeitmann/youtube-to-agent\nIt needs Claude Code and Python 3.10 or newer. Reading a video uses your normal Claude usage.\nHow to start: open the page, follow the install part, then give Claude a YouTube link.\n\nMy face and voice in this video are made with AI.",
+"status": "pending",
+"max_tries": 2,
+"source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2027-01-04_short_claude-watches-youtube",
+"approved": true,
+"synthetic": true
 }
 ]
