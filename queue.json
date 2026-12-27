@@ -894,5 +894,20 @@
 "source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2027-01-08_short_free-google-photos",
 "approved": true,
 "synthetic": true
+},
+{
+"id": "instagram_2027-01-09_short_one-agent_1798359290",
+"platform": "instagram",
+"at": "2027-01-09T23:05:00Z",
+"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2027-01-09_short_one-agent_ig-1798359207.mp4",
+"text": "Comment PLAYBOOK and I'll send you how to make your first skill, and the full talk.\n\nAnthropic saw teams spend months on many agents, then get the same result from one agent with a better prompt. For very big research, many agents still win.\n\nMy face and voice in this video are made with AI.\n\n#claude #aiagents #ai",
+"status": "pending",
+"max_tries": 2,
+"source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2027-01-09_short_one-agent",
+"approved": true,
+"synthetic": true,
+"thumb_offset_ms": 1445,
+"location_id": "108424279189115",
+"audio_name": "Zane AI original audio"
 }
 ]
