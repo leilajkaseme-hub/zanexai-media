@@ -921,5 +921,17 @@
 "source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2027-01-09_short_one-agent",
 "approved": true,
 "synthetic": true
+},
+{
+"id": "threads_2027-01-09_short_one-agent_1798359377",
+"platform": "threads",
+"at": "2027-01-09T23:05:00Z",
+"video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2027-01-09_short_one-agent_tt-1798359293.mp4",
+"text": "Anthropic saw teams spend months on many agents, then get the same result from one agent with a better prompt. For very big research, many agents still win.\n\nhttps://www.youtube.com/watch?v=CEvIs9y1uog\n\nMy face and voice in this video are made with AI.",
+"status": "pending",
+"max_tries": 2,
+"source": "/Users/Shared/Claude/personal-brand/09-research/daily-ideas/production/2026-12-24_top15/posting16/2027-01-09_short_one-agent",
+"approved": true,
+"synthetic": true
 }
 ]
