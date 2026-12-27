@@ -1,12 +1,5 @@
 [
 {
-"id": "ig_v2_anthropic_1019",
-"status": "done",
-"permalink": "https://www.instagram.com/reel/Dep26GSDLDZ/",
-"error": null,
-"posted": "2026-10-18T23:25:59+00:00"
-},
-{
 "id": "ig_v2_roast_1019",
 "status": "done",
 "permalink": "https://www.instagram.com/reel/DeqLdXuiqvM/",
@@ -1391,6 +1384,13 @@
 "permalink": "https://www.threads.com/@zanexai/post/Dhbgt31hxDZ",
 "error": null,
 "posted": "2026-12-26T23:16:41+00:00"
+},
+{
+"id": "facebook_2026-12-26_short_ai-daughter_1798152194",
+"status": "failed",
+"permalink": null,
+"error": "late: due 2026-12-26T23:14:00Z, still not posted 6 h later: held, not posted",
+"posted": null
 },
 {
 "id": "x_2026-12-26_short_ai-daughter_1798152197",
