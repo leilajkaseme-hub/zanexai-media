@@ -1,12 +1,5 @@
 [
 {
-"id": "ig_v2_roast_1019",
-"status": "done",
-"permalink": "https://www.instagram.com/reel/DeqLdXuiqvM/",
-"error": null,
-"posted": "2026-10-19T02:25:31+00:00"
-},
-{
 "id": "ig_v2_tokens_1019",
 "status": "done",
 "permalink": "https://www.instagram.com/reel/DeqAxtEiAps/",
@@ -1398,5 +1391,12 @@
 "permalink": "https://x.com/zanexai0/status/2136964758255366397",
 "error": null,
 "posted": "2026-12-26T23:18:10+00:00"
+},
+{
+"id": "instagram_2026-12-28_short_sonnet-costs-more_1798152312",
+"status": "done",
+"permalink": "https://www.instagram.com/reel/DhgqSg3sr4D/",
+"error": null,
+"posted": "2026-12-28T23:15:43+00:00"
 }
 ]
