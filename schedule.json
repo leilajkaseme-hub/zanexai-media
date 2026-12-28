@@ -315,21 +315,19 @@
 "published_id": "18117885478882131"
 },
 {
-"full_text": "The token price of Claude Sonnet 5.6 did not change. But on one coding test, a task went from 37 to 59 cents. On low effort it is 48. The new one also scores three times higher.\n\nThe setting: in Claude Code, type /effort and choose low\nAnthropic's own numbers: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\nHow effort works: https://platform.claude.com/docs/en/build-with-claude/effort\n\nMy face and voice in this video are made with AI.\n\n#claude #claudecode #ai",
-"synthetic": true,
 "id": "tiktok_2026-12-28_short_sonnet-costs-more_1798152383",
 "platform": "tiktok",
 "at": "2026-12-28T23:23:00Z",
-"status": "pending",
+"status": "done",
 "text": "The token price of Claude Sonnet 5.6 did not change. But on one coding test, a task went from 37 to 59 cents. On low effort it is 48. The new one also scores three times higher.\n\nThe setting: in Claude Code, type /effort and choose low\nAnthropic's own numbers: https://www.anthropic.com/claude-opus-5",
 "title": null,
 "cover_url": null,
 "thumb_offset_ms": null,
 "video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2026-12-28_short_sonnet-costs-more_tt-1798152315.mp4",
-"permalink": null,
-"error": "waiting for the TikTok post of the iPhone 12",
-"posted": null,
-"published_id": null
+"permalink": "https://www.tiktok.com/@zanexai/video/7724507567841496342",
+"error": null,
+"posted": "2026-12-28T23:55:13+00:00",
+"published_id": "tiktok"
 },
 {
 "id": "threads_2026-12-28_short_sonnet-costs-more_1798152385",
