@@ -1,12 +1,5 @@
 [
 {
-"id": "tt_v2_tokens_1019",
-"status": "done",
-"permalink": "https://www.tiktok.com/@zanexai/video/7698193520628075798",
-"error": null,
-"posted": "2026-10-19T02:03:40+00:00"
-},
-{
 "id": "tt_v2_anthropic_1019_retry",
 "status": "done",
 "permalink": "https://www.tiktok.com/@zanexai/video/7698162726597578006",
@@ -1391,6 +1384,13 @@
 "permalink": "https://www.threads.com/@zanexai/post/DhgqR01haPj",
 "error": null,
 "posted": "2026-12-28T23:16:27+00:00"
+},
+{
+"id": "facebook_2026-12-28_short_sonnet-costs-more_1798152387",
+"status": "failed",
+"permalink": null,
+"error": "late: due 2026-12-28T23:11:00Z, still not posted 6 h later: held, not posted",
+"posted": null
 },
 {
 "id": "x_2026-12-28_short_sonnet-costs-more_1798152389",
