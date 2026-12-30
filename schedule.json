@@ -514,12 +514,10 @@
 "published_id": null
 },
 {
-"full_text": "ChatGPT voice can now see your camera or your phone screen while you talk. Paid plans, iPhone and Android. It can miss fast things.\nhttps://help.openai.com/en/articles/20001274",
-"synthetic": true,
 "id": "x_2026-12-30_short_gpt-live_1798186535",
 "platform": "x",
 "at": "2026-12-30T23:07:00Z",
-"status": "pending",
+"status": "failed",
 "text": "ChatGPT voice can now see your camera or your phone screen while you talk. Paid plans, iPhone and Android. It can miss fast things.\nhttps://help.openai.com/en/articles/20001274",
 "title": null,
 "cover_url": null,
