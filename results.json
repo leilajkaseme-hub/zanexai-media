@@ -1,12 +1,5 @@
 [
 {
-"id": "instagram_2026-10-20_short_free-elevenlabs-alternative_1792529122",
-"status": "done",
-"permalink": "https://www.instagram.com/reel/Deu6j6tDXzK/",
-"error": null,
-"posted": "2026-10-20T22:33:52+00:00"
-},
-{
 "id": "tiktok_2026-10-20_short_free-elevenlabs-alternative_1792529122",
 "status": "done",
 "permalink": "https://www.tiktok.com/@zanexai/video/7698882065038576919",
@@ -1398,5 +1391,12 @@
 "permalink": "https://x.com/zanexai0/status/2138049845214752895",
 "error": null,
 "posted": "2026-12-29T23:09:55+00:00"
+},
+{
+"id": "threads_2026-12-30_short_gpt-live_1798186531",
+"status": "done",
+"permalink": "https://www.threads.com/@zanexai/post/DhlzB-eR90Q",
+"error": null,
+"posted": "2026-12-30T23:09:05+00:00"
 }
 ]
