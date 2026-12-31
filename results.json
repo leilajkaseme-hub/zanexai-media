@@ -1,12 +1,5 @@
 [
 {
-"id": "tiktok_2026-10-20_short_7-dollar-chip-ai-iphone_1792529157",
-"status": "done",
-"permalink": "https://www.tiktok.com/@zanexai/video/7698900527240809750",
-"error": null,
-"posted": "2026-10-20T23:46:57+00:00"
-},
-{
 "id": "instagram_2026-10-19_short_100-agents-fight_1792529267",
 "status": "done",
 "permalink": "https://www.instagram.com/reel/Dexe51jgILI/",
@@ -1384,6 +1377,13 @@
 "permalink": "https://www.instagram.com/reel/DhlzSlXMIQC/",
 "error": null,
 "posted": "2026-12-30T23:25:19+00:00"
+},
+{
+"id": "tiktok_2026-12-30_short_gpt-live_1798186530",
+"status": "failed",
+"permalink": null,
+"error": "late: due 2026-12-30T23:20:00Z, still not posted 6 h later: held, not posted",
+"posted": null
 },
 {
 "id": "threads_2026-12-30_short_gpt-live_1798186531",
