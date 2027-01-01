@@ -1,12 +1,5 @@
 [
 {
-"id": "instagram_2026-10-19_short_tv-ads-claude-code_1792599959",
-"status": "done",
-"permalink": "https://www.instagram.com/reel/Dexj56IiObQ/",
-"error": null,
-"posted": "2026-10-21T23:13:36+00:00"
-},
-{
 "id": "tiktok_2026-10-19_short_tv-ads-claude-code_1792599960",
 "status": "done",
 "permalink": "https://www.tiktok.com/@zanexai/video/7699268960008555798",
@@ -1398,5 +1391,12 @@
 "permalink": null,
 "error": "x_post.mjs exit 1:   - waiting for locator('[data-testid=\"tweetTextarea_0\"]').first() to be visible",
 "posted": null
+},
+{
+"id": "instagram_2027-01-01_short_rattle_1798186769",
+"status": "done",
+"permalink": "https://www.instagram.com/reel/Dhq84tpMOoT/",
+"error": null,
+"posted": "2027-01-01T23:10:53+00:00"
 }
 ]
