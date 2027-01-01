@@ -1,12 +1,5 @@
 [
 {
-"id": "threads_2026-10-20_short_never-paste-into-ai_1792529105",
-"status": "done",
-"permalink": "https://www.threads.com/@zanexai/post/DexEAJCDt-U",
-"error": null,
-"posted": "2026-10-21T18:34:50+00:00"
-},
-{
 "id": "threads_2026-10-20_short_free-elevenlabs-alternative_1792529122",
 "status": "done",
 "permalink": "https://www.threads.com/@zanexai/post/DexJPFaDN4v",
@@ -1391,6 +1384,13 @@
 "permalink": "https://www.threads.com/@zanexai/post/DhoXpD-RSaw",
 "error": null,
 "posted": "2026-12-31T23:07:27+00:00"
+},
+{
+"id": "facebook_2026-12-31_short_3d-builds_1798186692",
+"status": "failed",
+"permalink": null,
+"error": "late: due 2026-12-31T23:03:00Z, still not posted 6 h later: held, not posted",
+"posted": null
 },
 {
 "id": "x_2026-12-31_short_3d-builds_1798186694",
