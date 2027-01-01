@@ -1,12 +1,5 @@
 [
 {
-"id": "threads_2026-10-19_short_tv-ads-claude-code_1792599960",
-"status": "done",
-"permalink": "https://www.threads.com/@zanexai/post/DexkjYljqAH",
-"error": null,
-"posted": "2026-10-21T23:19:15+00:00"
-},
-{
 "id": "instagram_2026-10-19_short_13-skills-instagram-week_1792600102",
 "status": "done",
 "permalink": "https://www.instagram.com/reel/Dexo5rWDYSq/",
@@ -1398,5 +1391,12 @@
 "permalink": "https://www.threads.com/@zanexai/post/Dhq85-_BG4F",
 "error": null,
 "posted": "2027-01-01T23:11:34+00:00"
+},
+{
+"id": "x_2027-01-01_short_rattle_1798186829",
+"status": "failed",
+"permalink": null,
+"error": "x_post.mjs exit 1:   - waiting for locator('[data-testid=\"tweetTextarea_0\"]').first() to be visible",
+"posted": null
 }
 ]

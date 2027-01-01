@@ -664,12 +664,10 @@
 "published_id": null
 },
 {
-"full_text": "I sent one cent I did not have, and my test app gave me 184 quadrillion dollars. Rattle, Anthropic's own programming language, stops that bug before the app exists. It is a research preview.\nhttps://github.com/anthropics/rattle",
-"synthetic": true,
 "id": "x_2027-01-01_short_rattle_1798186829",
 "platform": "x",
 "at": "2027-01-01T23:10:00Z",
-"status": "pending",
+"status": "failed",
 "text": "I sent one cent I did not have, and my test app gave me 184 quadrillion dollars. Rattle, Anthropic's own programming language, stops that bug before the app exists. It is a research preview.\nhttps://github.com/anthropics/rattle",
 "title": null,
 "cover_url": null,
