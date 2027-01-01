@@ -632,21 +632,19 @@
 "published_id": null
 },
 {
-"full_text": "I sent one cent I did not have, and my test app gave me 184 quadrillion dollars. Rattle, Anthropic's own programming language, stops that bug before the app exists. It is a research preview.\n\nThe repo: https://github.com/anthropics/rattle\nMy test: a transfer of one cent with zero in the account. The optimized Rust build gave 18446744073709551615 cents. The normal Rust build stops with an error.\n\nMy face and voice in this video are made with AI.",
-"synthetic": true,
 "id": "threads_2027-01-01_short_rattle_1798186825",
 "platform": "threads",
 "at": "2027-01-01T23:10:00Z",
-"status": "pending",
+"status": "done",
 "text": "I sent one cent I did not have, and my test app gave me 184 quadrillion dollars. Rattle, Anthropic's own programming language, stops that bug before the app exists. It is a research preview.\n\nThe repo: https://github.com/anthropics/rattle\nMy test: a transfer of one cent with zero in the account. The",
 "title": null,
 "cover_url": null,
 "thumb_offset_ms": null,
 "video_url": "https://leilajkaseme-hub.github.io/zanexai-media/2027-01-01_short_rattle_tt-1798186772.mp4",
-"permalink": null,
+"permalink": "https://www.threads.com/@zanexai/post/Dhq85-_BG4F",
 "error": null,
-"posted": null,
-"published_id": null
+"posted": "2027-01-01T23:11:34+00:00",
+"published_id": "17951365206390308"
 },
 {
 "full_text": "I sent one cent I did not have, and my test app gave me 184 quadrillion dollars. Rattle, Anthropic's own programming language, stops that bug before the app exists. It is a research preview.\n\nThe repo: https://github.com/anthropics/rattle\nMy test: a transfer of one cent with zero in the account. The optimized Rust build gave 18446744073709551615 cents. The normal Rust build stops with an error.\n\nMy face and voice in this video are made with AI.\n\n#claude #programming #rust",
