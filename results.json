@@ -1,12 +1,5 @@
 [
 {
-"id": "instagram_2026-10-19_short_13-skills-instagram-week_1792600102",
-"status": "done",
-"permalink": "https://www.instagram.com/reel/Dexo5rWDYSq/",
-"error": null,
-"posted": "2026-10-21T23:57:33+00:00"
-},
-{
 "id": "tiktok_2026-10-19_short_13-skills-instagram-week_1792600103",
 "status": "done",
 "permalink": "https://www.tiktok.com/@zanexai/video/7699280074201140502",
@@ -1391,6 +1384,13 @@
 "permalink": "https://www.threads.com/@zanexai/post/Dhq85-_BG4F",
 "error": null,
 "posted": "2027-01-01T23:11:34+00:00"
+},
+{
+"id": "facebook_2027-01-01_short_rattle_1798186827",
+"status": "failed",
+"permalink": null,
+"error": "late: due 2027-01-01T23:10:00Z, still not posted 6 h later: held, not posted",
+"posted": null
 },
 {
 "id": "x_2027-01-01_short_rattle_1798186829",
